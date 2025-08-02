@@ -1,0 +1,27 @@
+@config "../tailwind.config.js";
+
+@import "tailwindcss";
+
+:root {
+  --color-light-background: 253 251 248;
+  --color-light-text: 41 37 36;
+  --color-light-accent: 180 83 9;
+  --color-light-accent-hover: 154 52 18;
+  --color-light-secondary: 7 89 133;
+  --color-light-highlight: 153 27 27;
+  --color-light-subtle: 120 113 108;
+  --color-light-card: 255 255 255;
+  --color-light-border: 245 245 244;
+}
+
+.dark {
+  --color-dark-background: 28 25 23;
+  --color-dark-text: 231 229 228;
+  --color-dark-accent: 251 191 36;
+  --color-dark-accent-hover: 245 158 11;
+  --color-dark-secondary: 56 189 248;
+  --color-dark-highlight: 248 113 113;
+  --color-dark-subtle: 120 113 108;
+  --color-dark-card: 41 37 36;
+  --color-dark-border: 68 64 60;
+}
